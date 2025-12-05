@@ -1,0 +1,75 @@
+###############################
+# Visual Studio / .NET
+###############################
+.vs/
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.rsuser
+*.sln.docstates
+
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+
+# Logs
+*.log
+
+# NuGet Packages
+*.nupkg
+packages/
+
+# Publish output
+publish/
+
+###############################
+# Rider IDE
+###############################
+.idea/
+*.iml
+
+###############################
+# VS Code
+###############################
+.vscode/
+
+###############################
+# General Temp Files
+###############################
+*.tmp
+*.temp
+
+###############################
+# Eclipse (Java Project)
+###############################
+.metadata/
+bin/         # Eclipse build
+tmp/
+*.tmp
+*.bak
+*.swp
+
+# Eclipse project files (optional ignore)
+# Uncomment if you don't want IDE files tracked
+#.project
+#.classpath
+#.settings/
+
+###############################
+# Java Build Outputs
+###############################
+*.class
+target/
+build/
+
+###############################
+# OS-specific
+###############################
+.DS_Store
+Thumbs.db
